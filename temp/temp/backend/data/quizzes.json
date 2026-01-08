@@ -1,0 +1,70 @@
+[
+  {
+    "id": "1766933823597",
+    "title": "Quiz - 1",
+    "questions": [
+      {
+        "section": "History",
+        "text": "Choose correct Series",
+        "type": "single_select",
+        "options": [
+          "ABC",
+          "CDE",
+          "DEF",
+          "JKL"
+        ],
+        "correct": "ABC"
+      },
+      {
+        "section": "History",
+        "text": "Capital of India?",
+        "type": "text",
+        "options": [],
+        "correct": "Delhi"
+      },
+      {
+        "section": "History",
+        "text": "2*5?",
+        "type": "integer",
+        "options": [
+          "5, 10, 20, 30"
+        ],
+        "correct": "10"
+      },
+      {
+        "section": "Social",
+        "text": "Select all even numbers",
+        "type": "multi_select",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "correct": [
+          "2",
+          "4"
+        ]
+      },
+      {
+        "section": "Social",
+        "text": "Select all numbers divided by 5",
+        "type": "multi_select",
+        "options": [
+          "6",
+          "10",
+          "20",
+          "40"
+        ],
+        "correct": [
+          "10",
+          "20",
+          "40"
+        ]
+      }
+    ],
+    "active": true,
+    "passpercentage": 10,
+    "questionsToShow": 3
+  }
+]
